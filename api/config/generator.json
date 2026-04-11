@@ -1,13 +1,14 @@
 {
-  "default_provider": "google",
+  "default_provider": "ollama",
   "providers": {
     "dashscope": {
-      "default_model": "qwen-plus",
+      "default_model": "mistral-nemo:latest",
       "supportsCustomModel": true,
       "models": {
-        "qwen-plus": {
-          "temperature": 0.7,
-          "top_p": 0.8
+        "mistral-nemo:latest": {
+          "temperature": 0.2,
+          "top_p": 0.8,
+          "num_ctx": 32000
         },
         "qwen-turbo": {
           "temperature": 0.7,
@@ -114,12 +115,12 @@
       }
     },
     "ollama": {
-      "default_model": "qwen3:1.7b",
+      "default_model": "mistral-nemo:latest",
       "supportsCustomModel": true,
       "models": {
-        "qwen3:1.7b": {
+        "mistral-nemo:latest": {
           "options": {
-            "temperature": 0.7,
+            "temperature": 0.2,
             "top_p": 0.8,
             "num_ctx": 32000
           }
